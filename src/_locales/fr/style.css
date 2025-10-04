@@ -1,0 +1,16 @@
+#left_div {
+  width: 330px;
+}
+#right_div {
+  width: calc(100% - 330px);
+  margin-left: 330px;
+}
+#main {
+  max-width: 1300px;
+}
+SPAN.buttonLabel {
+  width: 93px;
+}
+.modal BUTTON {
+	width: fit-content;
+}
